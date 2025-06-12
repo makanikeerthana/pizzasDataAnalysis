@@ -64,5 +64,5 @@ The analysis is based on four main relational tables:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/pizza-sales-sql.git
-   cd pizza-sales-sql
+   git clone https://github.com/Manoj-Kumar-8/pizzasDataAnalysis.git
+   cd pizzasDataAnalysis
